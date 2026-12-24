@@ -14,7 +14,7 @@ I’m a Flutter developer in Damascus. I build mobile apps in Arabic and English
   <tr>
     <td width="33%" valign="top">
       <a href="https://nawar-altibi.github.io/work/my-communication"><img src="assets/my-communication.webp" alt="My Communication: a 3D power meter on the phone, and a pigeon with headphones saying “Full bars up here.”"></a>
-      <h3>My Communication</h3>
+      <h3>My Communi&shy;cation</h3>
       A telecom engineering academy, live on Google Play. I’m one of its two Flutter developers.<br><br>
       <a href="https://nawar-altibi.github.io/work/my-communication">Case study</a>, <a href="https://play.google.com/store/apps/details?id=com.MyCommunicationkw.app">Google Play</a>
     </td>
