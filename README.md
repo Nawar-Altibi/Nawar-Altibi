@@ -25,9 +25,9 @@ I’m a Flutter developer in Damascus. I build mobile apps in Arabic and English
       <a href="https://ween-raho.web.app">Open it</a>, <a href="https://github.com/Nawar-Altibi/ween-raho">code</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/Nawar-Altibi/quran-memorizing"><img src="assets/wird.webp" alt="Wird: an arch that fills with stars as pages are memorized"></a>
+      <a href="https://github.com/Nawar-Altibi/quran-memorizing"><img src="assets/wird.webp" alt="Wird: a lamp lit inside an arch, over old Damascus at dusk, and a rope of lanterns behind the phone"></a>
       <h3>Wird</h3>
-      Memorize the Quran a page at a time. Every page you hold becomes a star.<br><br>
+      Memorize the Quran a page at a time. Every page becomes a star, and a lamp lights when the day is done.<br><br>
       <a href="https://nawar-altibi.github.io/quran-memorizing/">Open it</a>, <a href="https://github.com/Nawar-Altibi/quran-memorizing">code</a>
     </td>
   </tr>
@@ -52,6 +52,14 @@ I’m a Flutter developer in Damascus. I build mobile apps in Arabic and English
     </td>
   </tr>
 </table>
+
+### Same apps, wider rooms
+
+Ween Raho, Roznama and Wird live in the browser too, and on a laptop each one is a place: a juice shop, a tiled wall with a tear-off calendar, and old Damascus under the sky of this very minute.
+
+<a href="https://nawar-altibi.github.io/#rooms">
+  <img src="assets/rooms.webp" alt="A laptop opens on a juice-shop counter and plays Ween Raho, then the room turns into a tiled wall for Roznama and into old Damascus at dusk for Wird" width="100%">
+</a>
 
 ## The rest of the shelf
 
