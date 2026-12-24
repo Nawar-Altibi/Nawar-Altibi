@@ -45,10 +45,10 @@ I’m a Flutter developer in Damascus. I build mobile apps in Arabic and English
       <a href="https://nawar-altibi.github.io/work/mawaqef">Case study</a>, <a href="https://github.com/Nawar-Altibi/Mawaqef">code</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://roznama-planner.web.app"><img src="assets/roznama.webp" alt="Roznama on a phone"></a>
+      <a href="https://github.com/Nawar-Altibi/roznama"><img src="assets/roznama.webp" alt="Roznama on a phone"></a>
       <h3>Roznama</h3>
       The tear-off wall calendar, grown into a planner for tasks, habits and goals.<br><br>
-      <a href="https://roznama-planner.web.app">Open it</a>
+      <a href="https://roznama-planner.web.app">Open it</a>, <a href="https://github.com/Nawar-Altibi/roznama">code</a>
     </td>
   </tr>
 </table>
